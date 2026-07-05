@@ -1,0 +1,6 @@
+{
+  "name": "Doctor+",
+  "description": "Plataforma de streaming definitiva para os fãs brasileiros de Doctor Who Classic, spin-offs e muito mais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
